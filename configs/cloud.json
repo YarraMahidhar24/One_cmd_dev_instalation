@@ -1,0 +1,12 @@
+{
+  "name": "cloud",
+  "description": "Cloud CLIs (Chocolatey).",
+  "packages": [
+    "awscli",
+    "azure-cli",
+    "gcloudsdk"
+  ],
+  "npmPackages": [],
+  "pipPackages": []
+}
+

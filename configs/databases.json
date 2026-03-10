@@ -1,0 +1,13 @@
+{
+  "name": "databases",
+  "description": "Databases (Chocolatey).",
+  "packages": [
+    "postgresql",
+    "mysql",
+    "mongodb",
+    "redis-64"
+  ],
+  "npmPackages": [],
+  "pipPackages": []
+}
+

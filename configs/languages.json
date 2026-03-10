@@ -1,0 +1,26 @@
+{
+  "name": "languages",
+  "description": "Programming languages + backend frameworks (Chocolatey + pip + npm).",
+  "packages": [
+    "python",
+    "temurin17",
+    "nodejs-lts",
+    "golang",
+    "rust",
+    "dotnet-sdk",
+    "maven",
+    "gradle",
+    "springboot"
+  ],
+  "npmPackages": [
+    "express-generator"
+  ],
+  "pipPackages": [
+    "pipx",
+    "virtualenv",
+    "django",
+    "fastapi",
+    "uvicorn[standard]"
+  ]
+}
+

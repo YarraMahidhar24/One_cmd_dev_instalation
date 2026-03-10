@@ -1,0 +1,13 @@
+{
+  "name": "ai",
+  "description": "AI / ML libraries (pip).",
+  "packages": [],
+  "npmPackages": [],
+  "pipPackages": [
+    "tensorflow",
+    "torch",
+    "torchvision",
+    "torchaudio"
+  ]
+}
+

@@ -1,0 +1,14 @@
+{
+  "name": "core",
+  "description": "Core development tools (Chocolatey).",
+  "packages": [
+    "git",
+    "vscode",
+    "microsoft-windows-terminal",
+    "7zip",
+    "postman"
+  ],
+  "npmPackages": [],
+  "pipPackages": []
+}
+

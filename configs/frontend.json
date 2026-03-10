@@ -1,0 +1,13 @@
+{
+  "name": "frontend",
+  "description": "Frontend tooling (npm global packages).",
+  "packages": [],
+  "npmPackages": [
+    "create-react-app",
+    "@angular/cli",
+    "@vue/cli",
+    "bootstrap"
+  ],
+  "pipPackages": []
+}
+

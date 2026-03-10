@@ -1,0 +1,13 @@
+{
+  "name": "devops",
+  "description": "DevOps tools (Chocolatey).",
+  "packages": [
+    "docker-desktop",
+    "kubernetes-cli",
+    "terraform",
+    "kubernetes-helm"
+  ],
+  "npmPackages": [],
+  "pipPackages": []
+}
+
